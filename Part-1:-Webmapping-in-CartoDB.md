@@ -9,3 +9,5 @@ Once the files are imported, you will see the two tables in Your Datasets:
 ## View Data
 
 Click on the listings table and you will automatically be taken to the Data view. Note that the listings table has a Latitude and Longitude field. Click on the Map view and CartoDB will automatically identify these fields and display the data on the map!
+
+![](https://s3.amazonaws.com/s3.azavea.com/images/conf/aag/cartodb_view_listings.png)
