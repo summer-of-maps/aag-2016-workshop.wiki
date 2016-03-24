@@ -20,5 +20,5 @@ There's always two ways of editing data in CartoDB -- through SQL or the UI. In 
 
 ### Add URL to listings
 
-`ALTER TABLE airbnb_listings
+`ALTER TABLE airbnb_listings  
 ADD COLUMN url text;`
