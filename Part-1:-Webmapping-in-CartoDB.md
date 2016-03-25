@@ -20,10 +20,14 @@ There're two ways of editing data in CartoDB -- through SQL or the UI. In the fi
 
 ### Add URL to listings
 
-`ALTER TABLE listings    
-ADD COLUMN url text;`
+```
+ALTER TABLE listings    
+ADD COLUMN url text;
+```
 
-`UPDATE listings SET url = CONCAT('https://www.airbnb.com/rooms/', id)`
+```
+UPDATE listings SET url = CONCAT('https://www.airbnb.com/rooms/', id)
+```
 
 ### Explore the data
 Click on the filters button to open the Filters tab and choose a field to explore. Click on the SQL button to open the SQL tab, notice that it populates SQL code based on your filter.
@@ -36,19 +40,23 @@ Next up, we'll do a simple spatial analysis process you are probably familiar wi
 ### Spatial Join
 Create new fields in the sanfrancisco_supervisor_districts table called "airbnb_listings" and "avg_airbnb_price". Make sure the data is of type "number" for each field.
 
-`UPDATE sanfrancisco_supervisor_districts
+```
+UPDATE sanfrancisco_supervisor_districts
 SET airbnb_listings =  (
   SELECT COUNT(*)
   FROM listings
   WHERE ST_Intersects(the_geom, sanfrancisco_supervisor_districts.the_geom)
-)`
+)
+```
 
 
-```UPDATE sanfrancisco_supervisor_districts
+```
+UPDATE sanfrancisco_supervisor_districts
 SET avg_airbnb_price =  (
   SELECT AVG(price)
   FROM listings
   WHERE ST_Intersects(the_geom, sanfrancisco_supervisor_districts.the_geom)
-)```
+)
+```
 
 ## 4. Styling Data
