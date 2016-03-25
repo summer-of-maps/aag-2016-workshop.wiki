@@ -1,1 +1,0 @@
-![](aag-2016-workshop/images/Screen Shot 2016-03-25 at 2.09.27 PM.png)
