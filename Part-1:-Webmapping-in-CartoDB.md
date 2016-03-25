@@ -75,10 +75,28 @@ With the attribute data we calculated for supervisor districts and the rich attr
 
 There are several pre-styled basemaps you can use for your map. In the lower left corner, click Change basemap to explore the different options. Positron and Positron (lite) are good options if you want the background to be more contextual and have multiple datasets you are layering on top.
 
-### Styling Supervisor Districts
+### Styling supervisor districts
 
-Let's take a look at the number of airbnb listings per council district to get a sense of the landscape of the airbnb community. Open up the Map layer wizard and select the Choropleth tab. Select the airbnb_listings field and choose a nice color ramp.
+Let's take a look at the number of airbnb listings per council district to get a sense of the landscape of the airbnb community. Click the toggle to turn off the listings layer. Open up the Map layer wizard and select the Choropleth tab. Select the airbnb_listings field and choose a nice color ramp.
 
 ![](https://s3.amazonaws.com/s3.azavea.com/images/conf/aag/cartodb_listings_per_supervisor_district.png)
 
-We can see the most airbnb listings are in the supervisor district centered around the Castro and Noe Valley. Now switch the Column to avg_airbnb_price, and notice that the highest price airbns are in the Marina district and through downtown San Francisco.
+We can see the most airbnb listings are in the supervisor district centered around the Castro and Noe Valley. Now switch the Column to avg_airbnb_price, and notice that the highest price airbnbs are in the Marina district and through downtown San Francisco.
+
+We'll use this information later on, but for now let's just use the supervisor districts as boundaries. Click on Simple in the Map layer wizard, turn off the Polygon Fill and add a black Polygon stroke.
+
+![](https://s3.amazonaws.com/s3.azavea.com/images/conf/aag/cartodb_view_supervisor_districts.png)
+
+### Styling airbnb listings
+
+There are quite a few ways to display point data in CartoDB. Open the Map layer wizard again and let's explore. Similar to how we displayed supervisor district by choropleth, we can do the same for listings. Click on Choropleth and choose the price Column, so we can map airbnb listings by price. By default, the points are rather large, so decrease the market width and remove the stroke.
+
+![](https://s3.amazonaws.com/s3.azavea.com/images/conf/aag/cartodb_view_listings_on_districts.png)
+
+Play around with the other visualization types like Heatmap and Intensity.
+
+### CartoCSS
+
+CartoCSS is the language of cartographic design in CartoDB, developed by Mapbox. See CartoCSS for CartoDB reference [here](http://docs.cartodb.com/cartodb-platform/cartocss/).
+
+## 4. Sharing Data
