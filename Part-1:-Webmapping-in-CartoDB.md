@@ -44,11 +44,11 @@ SET airbnb_listings =  (
 )`
 
 
-`UPDATE sanfrancisco_supervisor_districts
+```UPDATE sanfrancisco_supervisor_districts
 SET avg_airbnb_price =  (
   SELECT AVG(price)
   FROM listings
   WHERE ST_Intersects(the_geom, sanfrancisco_supervisor_districts.the_geom)
-)`
+)```
 
 ## 4. Styling Data
