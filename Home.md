@@ -1,6 +1,6 @@
 # Creating Web Maps and Apps with Your Work
 
-You'll need to sign up for a  account for this workshop.
+You'll need to sign up for a [CartoDB](http://www.cartodb.com/) account for this workshop.
 
 ## Datasets you will need:
 * Inside Airbnb San Francisco Data -  http://insideairbnb.com/get-the-data.html
