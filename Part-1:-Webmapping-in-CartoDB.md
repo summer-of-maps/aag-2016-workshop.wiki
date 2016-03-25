@@ -40,6 +40,7 @@ Next up, we'll do a simple spatial analysis process you are probably familiar wi
 ### Spatial Join
 Create new fields in the sanfrancisco_supervisor_districts table called "airbnb_listings" and "avg_airbnb_price". Make sure the data is of type "number" for each field.
 
+**Set the number of airbnb listings in each supervisor district**
 ```
 UPDATE sanfrancisco_supervisor_districts
 SET airbnb_listings =  (
@@ -49,7 +50,7 @@ SET airbnb_listings =  (
 )
 ```
 
-
+**Set the average airbnb listing price for each supervisor district**
 ```
 UPDATE sanfrancisco_supervisor_districts
 SET avg_airbnb_price =  (
@@ -58,5 +59,7 @@ SET avg_airbnb_price =  (
   WHERE ST_Intersects(the_geom, sanfrancisco_supervisor_districts.the_geom)
 )
 ```
+
+![](https://s3.amazonaws.com/s3.azavea.com/images/conf/aag/cartodb_view_supervisor_table.png)
 
 ## 4. Styling Data
