@@ -34,9 +34,9 @@ Next up, we'll do a simple spatial analysis process you are probably familiar wi
 ### Spatial Join
 Create new fields in the sanfrancisco_supervisor_districts table called "airbnb_listings" and "avg_airbnb_price". Make sure the data is of type "number" for each field.
 
-'UPDATE sanfrancisco_supervisor_districts
+`UPDATE sanfrancisco_supervisor_districts
 SET airbnb_listings =  (
   SELECT COUNT(*)
   FROM listings
   WHERE ST_Intersects(the_geom, sanfrancisco_supervisor_districts.the_geom)
-)'
+)`
