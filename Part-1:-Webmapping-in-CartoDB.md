@@ -28,6 +28,8 @@ ADD COLUMN url text;`
 ### Explore the data
 Click on the filters button to open the Filters tab and choose a field to explore. Click on the SQL button to open the SQL tab, notice that it populates SQL code based on your filter.
 
+![](https://s3.amazonaws.com/s3.azavea.com/images/conf/aag/cartodb_filter.png)
+
 ## 3. Spatial Analysis
 Next up, we'll do a simple spatial analysis process you are probably familiar with in desktop GIS -- a spatial join. We're going to calculate the number of airbnb listings per supervisor districts then calculate the average listing price.
 
