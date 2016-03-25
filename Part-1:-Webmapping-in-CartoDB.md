@@ -63,3 +63,22 @@ SET avg_airbnb_price =  (
 ![](https://s3.amazonaws.com/s3.azavea.com/images/conf/aag/cartodb_view_supervisor_table.png)
 
 ## 4. Styling Data
+Create a map! Go to your account and click Maps in the dropdown, then select New Map. Select the two datasets in this workshop, sanfrancisco_supervisor_districts and listings. Click Create Map.
+
+![](https://s3.amazonaws.com/s3.azavea.com/images/conf/aag/cartodb_create_map.png)
+
+You'll be taken to a view with both layers and some simple styling. Give your map a name in the upper left corner.
+
+With the attribute data we calculated for supervisor districts and the rich attribute data of the airbnb listings, we've got plenty of interesting things we can map. Feel free to explore and create an interesting map. We'll go over the basics of styling different types of data and the options available in CartoDB.
+
+### Basemaps
+
+There are several pre-styled basemaps you can use for your map. In the lower left corner, click Change basemap to explore the different options. Positron and Positron (lite) are good options if you want the background to be more contextual and have multiple datasets you are layering on top.
+
+### Styling Supervisor Districts
+
+Let's take a look at the number of airbnb listings per council district to get a sense of the landscape of the airbnb community. Open up the Map layer wizard and select the Choropleth tab. Select the airbnb_listings field and choose a nice color ramp.
+
+![](https://s3.amazonaws.com/s3.azavea.com/images/conf/aag/cartodb_listings_per_supervisor_district.png)
+
+We can see the most airbnb listings are in the supervisor district centered around the Castro and Noe Valley. Now switch the Column to avg_airbnb_price, and notice that the highest price airbns are in the Marina district and through downtown San Francisco.
