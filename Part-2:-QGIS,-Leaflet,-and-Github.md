@@ -58,6 +58,7 @@ Let's explore the CartoDB plugin first. This plugin allows you to connect direct
 A major component of a well-designed map is the basemap. While basemaps can be desgined attractively, one of their most important functions is to provide context. We've all seen maps where the study area is floating in white space. It's jarring. The OpenLayers plugin for QGIS allows users to add a number of free base layers from open source and commercial providers. 
   * Under the Web menu click **"OpenLayers Plugin"**
   * From there, simply select a map provider, a specific basemap, and then wait for the map tiles to load. Voila! Instant context!
+
 ### Use QGIS2Web to Publish web map applications
 One of the chief advantages of the advances in web mapping technology is the ability to quickly and easily share you creations with colleagues and the public. While there are a number of very strong "web map in a box" solutions ([ArcGIS Online](http://www.arcgisonline.com), [CartoDB](http://www.cartodb.com), and [Mapbox](http://www.mapbox.com)), sometimes it's nice to have total ownership and control over the product. 
 
