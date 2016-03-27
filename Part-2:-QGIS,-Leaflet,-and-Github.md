@@ -30,26 +30,26 @@ QGIS is an open source desktop GIS platform alternative to ArcGIS. Here are some
 QGIS has an active community of contributors who create plugins that extend the software's functionality in all sorts of ways, from adding new file compatibilities, new analysis tools, and web mapping technologies. To explore the available QGIS plugins, click top menu bar "Plugins" > "Manage and Install Plugins..."
 ### [CartoDB Official Plugin](http://blog.cartodb.com/qgis-plugin/) 
 Let's explore the CartoDB plugin first. This plugin allows you to connect directly to and interact with your CartoDB account. You can download and upload data, as well as perform [PostGIS](http://postgis.net/) SQL queries.
- * #### Plugin Setup:
+ #### Plugin Setup:
     1. After installing the plugin, check the newly created **"Web"** menu on the top of QGIS, and look for a newly created row of CartoDB icons. You'll need to enter in your **account name**, and your **API key**
     2. Log into your CartoDB account to find your API Key
 ![CartoDB Account Page](4cartodbpluginacct)
     3. Click in the top right on your account icon, select the "API Keys" option
     4. Copy the API Key, and paste into the CartoDB plugin back in QGIS. If everything works, you should be logged in.
 ![CartoDB API Key Screen](5apikeyscreen)
- * #### Downloading data to QGIS through CartoDB
+ #### Downloading data to QGIS through CartoDB
    * Click on **Web > CartoDB Plugin > Add CartoDB Layer**
    * Highlight both layers: **"listings"** and **"sanfrancisco_supervisor_districts"**
    * Press "OK"
    * If all goes well you should now see two layers of files in QGIS ![Both layers](layersdown)
- * #### Querying data with the CartoDB plugin
+ #### Querying data with the CartoDB plugin
    * Query data when you first download to QGIS by pressing the **SQL button** on the left
    * Add a new query based layer by selecting **Web > CartoDB Plugin > Add SQL Query Layer**
    * Test out a query by typing in:
      * ```sql SELECT * FROM listings WHERE price < 100```
      * You can press **"Test Query"** to see if the result is valid. 
      * Hit ready to pass the query to CartoDB, and the layer will add to QGIS!
- * #### Uploading data to CartoDB from QGIS
+ #### Uploading data to CartoDB from QGIS
    * Just like you can pull data from CartoDB you can also upload back. Sometimes it's easier to use built-in geoprocessing tools in a desktop GIS than to figure out the equivalent in PostGIS.
    * Try performing your own analysis, like buffering, and then uploading the result to CartoDB by using the **"Upload Layers to CartoDB"** button.
 ### Exploring basemaps with OpenLayers
