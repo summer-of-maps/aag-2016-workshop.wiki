@@ -52,7 +52,8 @@ Let's explore the CartoDB plugin first. This plugin allows you to connect direct
    * Highlight both layers: **"listings"** and **"sanfrancisco_supervisor_districts"**
    * Press "OK"
    * If all goes well you should now see two layers of files in QGIS ![Both layers](https://raw.githubusercontent.com/TDahlberg/images/master/layersdown.png)
- #### Querying data with the CartoDB plugin
+ 
+#### Querying data with the CartoDB plugin
    * Query data when you first download to QGIS by pressing the **SQL button** on the left
    * Add a new query based layer by selecting **Web > CartoDB Plugin > Add SQL Query Layer**
    * Test out a query by typing in:
