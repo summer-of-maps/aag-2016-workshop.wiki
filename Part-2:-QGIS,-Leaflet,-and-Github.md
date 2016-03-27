@@ -37,12 +37,14 @@ Let's explore the CartoDB plugin first. This plugin allows you to connect direct
     3. Click in the top right on your account icon, select the "API Keys" option
     4. Copy the API Key, and paste into the CartoDB plugin back in QGIS. If everything works, you should be logged in.
 ![CartoDB API Key Screen](5apikeyscreen)
- #### Downloading data to QGIS through CartoDB
+ 
+#### Downloading data to QGIS through CartoDB
    * Click on **Web > CartoDB Plugin > Add CartoDB Layer**
    * Highlight both layers: **"listings"** and **"sanfrancisco_supervisor_districts"**
    * Press "OK"
    * If all goes well you should now see two layers of files in QGIS ![Both layers](layersdown)
- #### Querying data with the CartoDB plugin
+
+#### Querying data with the CartoDB plugin
    * Query data when you first download to QGIS by pressing the **SQL button** on the left
    * Add a new query based layer by selecting **Web > CartoDB Plugin > Add SQL Query Layer**
    * Test out a query by typing in:
