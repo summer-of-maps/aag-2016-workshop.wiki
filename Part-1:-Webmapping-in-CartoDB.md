@@ -97,6 +97,87 @@ Play around with the other visualization types like Heatmap and Intensity.
 
 ### CartoCSS
 
-CartoCSS is the language of cartographic design in CartoDB, developed by Mapbox. See CartoCSS for CartoDB reference [here](http://docs.cartodb.com/cartodb-platform/cartocss/).
+CartoCSS is the language of cartographic design in CartoDB, developed by Mapbox. See CartoCSS for CartoDB reference [here](http://docs.cartodb.com/cartodb-platform/cartocss/). Click the CSS tab to edit.
 
+```
+#listings{
+  marker-fill-opacity: 0.8;
+  marker-line-color: #FFF;
+  marker-line-width: 0;
+  marker-line-opacity: 1;
+  marker-width: 3.5;
+  marker-fill: #F1EEF6;
+  marker-allow-overlap: true;
+}
+#listings [ price <= 12000] {
+   marker-fill: #91003F;
+}
+#listings [ price <= 700] {
+   marker-fill: #CE1256;
+}
+#listings [ price <= 450] {
+   marker-fill: #E7298A;
+}
+#listings [ price <= 300] {
+   marker-fill: #DF65B0;
+}
+#listings [ price <= 225] {
+   marker-fill: #C994C7;
+}
+#listings [ price <= 150] {
+   marker-fill: #D4B9DA;
+}
+#listings [ price <= 90] {
+   marker-fill: #F1EEF6;
+}
+```
+
+### Infowindows and hover effects
+
+CartoDB lets you interactively select fields to display in an infowindow. There are two options -- Click and Hover. For the listings, copy and paste this code into the Custom HTML of the Click tab.
+
+```
+<div class="cartodb-popup v2">
+  <a href="#close" class="cartodb-popup-close-button close">x</a>
+  <div class="cartodb-popup-content-wrapper">
+        <h4 style="margin-left: -15px; margin-right: -15px; width:auto; margin-top: -15px; padding: 14px; text-align:center; color:white;font-weight: normal; text-transform: none; background:rgb(255,90,95); font-size: 17px">{{name}}</h4></div>
+    <div class="cartodb-popup-content">
+      <p style="margin-left: 10px">{{room_type}} -- ${{price}}</p>
+      <p style="margin-left: 10px"><a href="{{url}}">View Listing</a></p>
+    </div>
+  </div>
+  <div class="cartodb-popup-tip-container"></div>
+</div>
+```
+
+**Legends**
+
+We can spruce up CartoDB's default legend as well with some custom HTML. Click the legends tab to customize the legend.
+
+```
+<div class='cartodb-legend choropleth'>
+<div class="legend-title" style="color:#284a59">Listing Price</div>
+
+<ul>
+
+	<li class="graph leg" style="border-radius: 0; border:none">
+
+<div class="colors">
+<div class="quartile" style="background-color:#F1EEF6"></div>
+<div class="quartile" style="background-color:#D4B9DA"></div>
+<div class="quartile" style="background-color:#C994C7"></div>
+<div class="quartile" style="background-color:#DF65B0"></div>
+<div class="quartile" style="background-color:#E7298A"></div>
+<div class="quartile" style="background-color:#CE1256"></div>
+<div class="quartile" style="background-color:#91003F"></div>
+	</li>
+</ul>
+<p style="padding-top:5px">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$150&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;300&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;700&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1200</p></div>
+```
+See this blog post for more information on customizing infowindows and legends: http://www.azavea.com/blogs/atlas/2015/09/making-custom-infowindows-and-legends-in-cartodb-editor/
 ## 4. Sharing Data
+Let's set up the map for sharing with the public. Click the Options button on the lower left of the map to configure the options you want for your map.
+
+![](https://s3.amazonaws.com/s3.azavea.com/images/conf/aag/cartodb_options.png)
+
+![](https://s3.amazonaws.com/s3.azavea.com/images/conf/aag/cartodb_publish_map.png)
