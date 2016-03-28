@@ -176,8 +176,10 @@ We can spruce up CartoDB's default legend as well with some custom HTML. Click t
 ```
 See this blog post for more information on customizing infowindows and legends: http://www.azavea.com/blogs/atlas/2015/09/making-custom-infowindows-and-legends-in-cartodb-editor/
 ## 4. Sharing Data
-Let's set up the map for sharing with the public. Click the Options button on the lower left of the map to configure the options you want for your map.
+Let's set up the map for sharing with the public. Click the Options button on the lower left of the map to configure the options you want for your map. You can choose options like having a fixed title, description, search box, zoom controls and a layer selector.
 
 ![](https://s3.amazonaws.com/s3.azavea.com/images/conf/aag/cartodb_options.png)
+
+At the top left of the page, there are also drop downs to add elements like titles, images and text. You can also preview how the map will be visible on desktop versus mobile and can export the map as an image.
 
 ![](https://s3.amazonaws.com/s3.azavea.com/images/conf/aag/cartodb_publish_map.png)
