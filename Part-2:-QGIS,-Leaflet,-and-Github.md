@@ -57,7 +57,7 @@ Let's explore the CartoDB plugin first. This plugin allows you to connect direct
    * Query data when you first download to QGIS by pressing the **SQL button** on the left
    * Add a new query based layer by selecting **Web > CartoDB Plugin > Add SQL Query Layer**
    * Test out a query by typing in:
-     * ```sql SELECT * FROM listings WHERE price < 100```
+     * ```SELECT * FROM listings WHERE price < 100```
      * You can press **"Test Query"** to see if the result is valid. 
 
 ![CartoDB Plugin Query screen](https://raw.githubusercontent.com/TDahlberg/images/master/querytest.png)
@@ -65,6 +65,7 @@ Let's explore the CartoDB plugin first. This plugin allows you to connect direct
 #### Uploading data to CartoDB from QGIS
    * Just like you can pull data from CartoDB you can also upload back. Sometimes it's easier to use built-in geoprocessing tools in a desktop GIS than to figure out the equivalent in PostGIS.
    * Try performing your own analysis, like buffering, and then uploading the result to CartoDB by using the **"Upload Layers to CartoDB"** button.
+
 ### Exploring basemaps with OpenLayers
 While basemaps can be desgined attractively, one of their most important functions is to provide context. We've all seen maps where the study area is floating in white space. It's jarring. The OpenLayers plugin for QGIS allows users to add a number of free base layers from open source and commercial providers.
   * Under the Web menu click **"OpenLayers Plugin"** ![OpenLayers basemap options](https://raw.githubusercontent.com/TDahlberg/images/master/openlayers.png)
